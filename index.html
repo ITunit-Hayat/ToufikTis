@@ -3,9 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173b36">
+  <meta name="theme-color" content="#0f766e">
   <meta name="description" content="Gestion du stock des produits chimiques sensibles.">
   <title>Suivi des produits sensibles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -35,11 +38,11 @@
       </div>
       <nav class="main-nav" aria-label="Navigation principale">
         <button class="nav-link active" data-view="dashboard"><span>▦</span> Vue d'ensemble</button>
-        <button class="nav-link" data-view="receipts"><span>↓</span> Réception de stock</button>
-        <button class="nav-link" data-view="consumption"><span>↑</span> Consommation</button>
-        <button class="nav-link" data-view="reports"><span>▤</span> Rapports</button>
+        <button class="nav-link" data-view="receipts"><span>📥</span> Réception de stock</button>
+        <button class="nav-link" data-view="consumption"><span>📤</span> Consommation</button>
+        <button class="nav-link" data-view="reports"><span>📄</span> Rapports</button>
         <button class="nav-link" data-view="history"><span>📋</span> Historique</button>
-        <button class="nav-link" data-view="products"><span>⚗</span> Produits</button>
+        <button class="nav-link" data-view="products"><span>⚗️</span> Produits</button>
       </nav>
       <div class="sidebar-bottom">
         <div class="secure-note"><span class="status-dot"></span><span>Session sécurisée</span></div>
@@ -129,7 +132,7 @@
         <form id="consumptionForm" class="panel form-panel">
           <div class="form-grid two-col">
             <div class="field"><label for="consumptionDate">Date de sortie *</label><input id="consumptionDate" type="date" required></div>
-            <div class="field"><label for="consumptionProduct">Produit *</label><select id="consumptionProduct" required></select></div>
+            <div class="field"><label for="consumptionProduct">Produit *</label><select id="consumptionProduct" required></select><small id="consumptionStockHint" class="muted" style="margin-top:4px;display:block;"></small></div>
             <div class="field"><label for="consumptionQuantity">Quantité (Kg) *</label><input id="consumptionQuantity" type="number" min="0.001" step="0.001" required placeholder="0,000"></div>
             <div class="field"><label for="consumptionDepartment">Atelier / service</label><input id="consumptionDepartment" maxlength="120" placeholder="Ex. : Atelier de teinture"></div>
             <div class="field"><label for="consumptionReason">Motif / destination</label><input id="consumptionReason" maxlength="160" placeholder="Motif de la sortie"></div>
